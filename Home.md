@@ -31,8 +31,18 @@ Task for Day-3:
 Task for Day-4:
 1. Create MongoDB Atlas account
 1. Push json data to Atlas
-1. Connection application with MongoDB Atlas instead local
+1. Connection application with MongoDB Atlas instead local DB
 1. Test application 
+
+Task for Day-5:
+
+1. Create Heroku Account
+1. Deploy application into Heroku server
+1. Test all the API's using test RestClient or Postman
+
+By EOD of-5: We should be in position to Development and Deploy  the server application using cloud services.
+
+ 
 
 
 
