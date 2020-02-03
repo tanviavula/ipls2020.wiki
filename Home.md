@@ -15,3 +15,21 @@ Task for Day-2:
 Create Spring Boot Application:
 
 [Spring Boot Project](https://start.spring.io/)
+
+1. Gradle Project
+1. Design class diagrams
+1. Identify the api methods required for DAO and Service
+1. Create Service and DAO interface
+1. Provide implementation for DAO and write the Test cases 
+
+Task for Day-3:
+1. Provide implementation for Service and write the Test cases
+1. Write the REST API
+1. Test the REST API using RestClient or PostMan
+1. Write the unit test case for the REST API's 
+
+
+
+
+
+
