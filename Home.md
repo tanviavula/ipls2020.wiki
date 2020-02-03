@@ -28,6 +28,12 @@ Task for Day-3:
 1. Test the REST API using RestClient or PostMan
 1. Write the unit test case for the REST API's 
 
+Task for Day-4:
+1. Create MongoDB Atlas account
+1. Push json data to Atlas
+1. Connection application with MongoDB Atlas instead local
+1. Test application 
+
 
 
 
